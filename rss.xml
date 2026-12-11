@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+<channel>
+  <title>통인엔딩컨시어지 유품정리 소식</title>
+  <link>https://tonginending.netlify.app/news.html</link>
+  <description>통인익스프레스 마케팅부서가 전하는 통인엔딩컨시어지 유품정리 소식과 안내 글이에요.</description>
+  <language>ko</language>
+  <item>
+    <title><![CDATA[예시 글입니다 (삭제해도 됩니다)]]></title>
+    <link>https://tonginending.netlify.app/post-2026-12-04-example.html</link>
+    <guid>https://tonginending.netlify.app/post-2026-12-04-example.html</guid>
+    <description><![CDATA[소식 글쓰기 자동화가 잘 작동하는지 확인하기 위한 예시 글이에요. 확인이 끝나면 지워도 됩니다.]]></description>
+    <category><![CDATA[회사 소식]]></category>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+  </item>
+  <item>
+    <title><![CDATA[지방·해외에 살 때 서울 부모님 집 유품정리 맡기는 법]]></title>
+    <link>https://tonginending.netlify.app/post-2026-12-04-seoul-remote-estate-cleanup.html</link>
+    <guid>https://tonginending.netlify.app/post-2026-12-04-seoul-remote-estate-cleanup.html</guid>
+    <description><![CDATA[멀리 살아 현장에 가기 어려워도 서울·수도권 부모님 집 유품정리는 맡길 수 있어요. 진행 순서와 계약 전에 글로 정할 세 가지를 짧게 정리했어요.]]></description>
+    <category><![CDATA[유품정리 가이드]]></category>
+    <pubDate>Fri, 04 Dec 2026 00:00:00 GMT</pubDate>
+  </item>
+</channel>
+</rss>
